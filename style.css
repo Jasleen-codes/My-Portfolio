@@ -563,6 +563,14 @@ section>div>p:first-of-type{
     box-shadow:var(--shadow);
     transition:var(--transition);
 }
+.project-card{
+    display:flex;
+    flex-direction:column;
+}
+
+.project-content{
+    flex:1;
+}
 
 .project-card:hover{
     transform:translateY(-12px);
