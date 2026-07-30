@@ -9,6 +9,7 @@
     <!-- CSS Link --><link rel="stylesheet" href="style.css">
      <meta name="description" content="Portfolio of Jasleen Kaur - B.Tech CSE student, Python developer, and aspiring Full Stack & Cloud Developer.">
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+     
 </head>
 <body>
    <header>
@@ -45,7 +46,7 @@
                 skilled Software Developer.
                     </p>
                     <div class="hero-buttons">
-                        <a href="assets/Jasleen_Kaur_Resume.pdf" class="btn">
+                        <a href="assets/Jasleen_Kaur_RESUME.pdf" class="btn">
                     Download Resume</a>
                     <a href="#contact" class="btn">
                         Contact Me
@@ -448,29 +449,36 @@
             </div>
 
             <!-- Contact Form -->
-            <form class="contact-form">
+            <form class="contact-form" id="contact-form">
+
+            
 
                 <input
-                    type="text"
+                     type="text"
+                    name="from_name"
                     placeholder="Your Name"
                     required
-                >
+>
 
                 <input
                     type="email"
+                    name="from_email"
                     placeholder="Your Email"
                     required
-                >
+>
 
                 <textarea
+                    name="message"
                     rows="6"
                     placeholder="Your Message"
                     required>
-                </textarea>
+                    </textarea>
 
-                <button type="submit">
+                <button type="submit" id="send-btn">
                     Send Message
-                </button>
+                    </button>
+
+                    <p id="status-message"></p>
 
             </form>
 
@@ -507,6 +515,7 @@
 </footer>
 
     
-    
+ <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+     <script src="script.js"></script>   
 </body>
 </html>
